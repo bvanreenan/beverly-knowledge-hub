@@ -550,8 +550,9 @@ export default function App() {
                     <Lock size={12} /> Admin
                   </button>
                 ) : (
-                  <span className="text-green-600 flex items-center gap-1.5 text-xs">
-                    <LogIn size={12} /> Admin Active
+                  <button onClick={() => setIsAdmin(false)}
+				  className="text-green-600 hover:text-red-500 flex items-center gap-1.5 bg-transparent border-none cursor-pointer font-bold text-xs uppercase tracking-wider transition-colors">
+                    <LogIn size={12} /> Logout
                   </span>
                 )}
               </div>
