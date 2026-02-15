@@ -369,7 +369,7 @@ export default function App() {
             className="flex items-center gap-3 bg-white text-slate-950 px-7 py-4 rounded-2xl font-extrabold uppercase text-[11px] tracking-[0.15em] hover:bg-blue-50 transition-colors no-underline">
             <Linkedin size={18} /> LinkedIn
           </a>
-          <a href="mailto:contact@beverlyvanreenan.com"
+          <a href="mailto:contact@beverlyvanreenan2.com"
             className="flex items-center gap-3 bg-blue-800 text-white px-7 py-4 rounded-2xl font-extrabold uppercase text-[11px] tracking-[0.15em] hover:bg-blue-700 transition-colors no-underline">
             <MessageSquare size={18} /> Professional Inquiry
           </a>
